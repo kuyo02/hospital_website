@@ -1,0 +1,74 @@
+ nav{
+      background-color: cadetblue;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px 5px;
+    }
+    nav ul{
+      display: flex;
+      list-style-type: none;
+    }
+    nav ul li{
+      margin: 0 20px;
+    }
+    nav ul li a{
+      text-decoration: none;
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    nav ul li a:hover{
+      background-color: black;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 20px;
+    }
+    .hero-text{
+        color: black;
+        font-size: 36px;
+        font-weight: bold;
+        text-align: center;
+        text-decoration: underline;
+        position: relative;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    p{
+        color: black;
+        font-size: 21px;
+        font-weight: bold;
+        margin: 20px;
+        line-height: 1.6;
+    }
+    .content{
+       color: black;
+    }
+    footer{
+        text-align: center;
+        padding: 10px;
+        background-color: cadetblue;
+        color: black;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+    iframe{
+        border-radius: 15px;
+        margin: 20px;
+        width: 1300px;
+    }
+   .youtube{
+        display:flex;
+       gap: 10px;
+   }
+main{
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+section{
+    background-color: cadetblue;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
